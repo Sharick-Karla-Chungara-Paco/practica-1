@@ -2,13 +2,14 @@
   "name": "practica-1",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "src/infrastructure/main.js",
   "scripts": {
     "test": "node --test",
     "lint": "eslint src tests",
     "format": "prettier --write src tests *.cjs *.json",
     "format:check": "prettier --check src tests *.cjs *.json",
-    "check:deps": "depcruise --config .dependency-cruiser.cjs src"
+    "check:deps": "depcruise --config .dependency-cruiser.cjs src",
+    "start": "node src/infrastructure/main.js"
   },
   "keywords": [],
   "author": "",
